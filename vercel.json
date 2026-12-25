@@ -1,0 +1,8 @@
+{
+  "installCommand": "npm --prefix frontend install",
+  "buildCommand": "npm --prefix frontend run build -- --configuration=production",
+  "outputDirectory": "frontend/dist/insureai-frontend/browser",
+  "rewrites": [
+    { "source": "/((?!.*\\..*).*)", "destination": "/index.html" }
+  ]
+}
