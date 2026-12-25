@@ -1,0 +1,131 @@
+[
+  {
+    "policyType": "MOTOR",
+    "policyCode": "POL-MTR-COMP",
+    "title": "InsureAI Comprehensive Motor Protect",
+    "sections": [
+      {
+        "sectionId": "MTR-1.1",
+        "title": "Policy Overview & Coverage Limit",
+        "keywords": ["overview", "limit", "idv", "maximum", "coverage limit", "sum insured", "motor", "car", "vehicle"],
+        "content": "Comprehensive Motor Protect covers private four-wheelers and two-wheelers registered in India against own-damage and third-party liabilities. Standard Insured Declared Value (IDV) coverage limit is up to ₹8,00,000 for private cars (configurable per policy schedule). Compulsory deductible of ₹1,000 applies to each own-damage claim."
+      },
+      {
+        "sectionId": "MTR-2.1",
+        "title": "Accidental Damage & Collision Coverage",
+        "keywords": ["accident", "accidental", "damage", "collision", "crash", "dent", "bumper", "windshield", "repair", "covered"],
+        "content": "Accidental external damage caused by collision, overturning, falling objects, or road hazards is covered under Section 2.1. Repair expenses at authorized cashless garages or non-network workshops (via reimbursement) are payable up to the policy IDV, subject to depreciation on rubber, plastic, and glass parts unless Zero-Depreciation add-on is active."
+      },
+      {
+        "sectionId": "MTR-2.2",
+        "title": "Natural Calamities, Fire & Theft",
+        "keywords": ["fire", "flood", "earthquake", "storm", "theft", "stolen", "riot", "calamity", "natural"],
+        "content": "Loss or damage caused by fire, explosion, lightning, flood, cyclone, earthquake, landslide, riot, strike, or total theft of the insured vehicle is covered. For theft claims, an FIR filed within 24 hours and RC surrender are mandatory."
+      },
+      {
+        "sectionId": "MTR-2.3",
+        "title": "Third-Party Liability",
+        "keywords": ["third party", "liability", "injury", "death", "property damage", "legal"],
+        "content": "Covers legal liability for bodily injury or death of third parties (unlimited as per Motor Vehicles Act) and third-party property damage up to ₹7,50,000."
+      },
+      {
+        "sectionId": "MTR-3.1",
+        "title": "Exclusions",
+        "keywords": ["exclusion", "excluded", "not covered", "drunk", "alcohol", "license", "wear", "tear", "consequential", "racing", "commercial"],
+        "content": "The policy does NOT cover: (1) Driving under the influence of alcohol or intoxicating substances; (2) Driving without a valid driving license; (3) Normal wear and tear, mechanical or electrical breakdown; (4) Consequential loss such as engine hydrostatic lock (unless Engine Protect add-on is active); (5) Damage occurring outside the geographical area of India; (6) Use of private vehicle for racing, pace-making, or commercial hire."
+      },
+      {
+        "sectionId": "MTR-4.1",
+        "title": "Required Documents for Motor Claims",
+        "keywords": ["document", "required", "upload", "proof", "invoice", "bill", "fir", "rc", "license", "photo", "claim"],
+        "content": "Required documents for a motor insurance claim include: (1) Duly completed claim form with policy number; (2) Copy of Vehicle Registration Certificate (RC); (3) Valid Driving License of the person driving at the time of incident; (4) Detailed repair invoice or workshop estimate with itemized parts and labor costs; (5) Photographs of the damaged vehicle and accident scene; (6) Police FIR copy in case of theft, third-party injury, or major collision."
+      },
+      {
+        "sectionId": "MTR-5.1",
+        "title": "Claim Intimation Timeline & Settlement",
+        "keywords": ["timeline", "time", "days", "deadline", "settlement", "process", "notify", "report"],
+        "content": "Accidental damage claims should be intimated within 48 hours of the incident and theft claims within 24 hours. Surveyors or AI-assisted investigators review submitted documents within 3 business days. Approved reimbursement claims are settled within 7 to 10 business days."
+      }
+    ]
+  },
+  {
+    "policyType": "HEALTH",
+    "policyCode": "POL-HLT-PLUS",
+    "title": "InsureAI Family Health Plus",
+    "sections": [
+      {
+        "sectionId": "HLT-1.1",
+        "title": "Sum Insured & Coverage Overview",
+        "keywords": ["overview", "limit", "sum insured", "coverage limit", "health", "medical", "family", "hospital"],
+        "content": "Family Health Plus provides comprehensive hospitalization and daycare coverage up to ₹5,00,000 per policy year on a floater basis (configurable per policy schedule). Room rent is covered up to 2% of sum insured per day for standard single private AC room, and ICU charges are covered up to 4% per day."
+      },
+      {
+        "sectionId": "HLT-2.1",
+        "title": "Inpatient Hospitalization & Daycare Procedures",
+        "keywords": ["hospitalization", "inpatient", "daycare", "surgery", "icu", "doctor", "medicine", "covered", "cover", "accident", "accidental"],
+        "content": "Covers medical expenses incurred for inpatient hospitalization exceeding 24 continuous hours, including room charges, nursing, surgeon and specialist fees, OT charges, anesthesia, blood, oxygen, diagnostics, and medicines. Also covers 500+ listed daycare procedures (such as cataract surgery, dialysis, and chemotherapy) requiring less than 24 hours. Accidental emergency hospitalization is covered from Day 1 with no waiting period."
+      },
+      {
+        "sectionId": "HLT-2.2",
+        "title": "Pre- and Post-Hospitalization Expenses",
+        "keywords": ["pre", "post", "before", "after", "follow up", "diagnostic", "pharmacy", "test"],
+        "content": "Covers relevant medical expenses incurred up to 30 days prior to hospitalization and up to 60 days following discharge, provided they directly relate to the same covered condition."
+      },
+      {
+        "sectionId": "HLT-3.1",
+        "title": "Waiting Periods",
+        "keywords": ["waiting", "period", "pre-existing", "30 days", "24 months", "chronic", "ped"],
+        "content": "Initial waiting period is 30 days from policy inception for non-accidental illnesses. Specific listed conditions (hernia, cataract, joint replacement) carry a 24-month waiting period. Pre-existing diseases (PED) are covered after 36 months of continuous policy renewal."
+      },
+      {
+        "sectionId": "HLT-3.2",
+        "title": "Exclusions",
+        "keywords": ["exclusion", "excluded", "not covered", "cosmetic", "dental", "maternity", "opd", "vitamin", "self-inflicted"],
+        "content": "The policy does NOT cover: (1) Cosmetic or aesthetic surgery unless medically necessary after an accident; (2) Routine dental treatment, spectacles, contact lenses, or hearing aids; (3) Outpatient (OPD) consultations unless included in rider; (4) Non-allopathic experimental treatments; (5) Injuries from self-inflicted harm, substance abuse, or adventure sports; (6) Non-medical consumables such as gloves, syringes, and registration fees."
+      },
+      {
+        "sectionId": "HLT-4.1",
+        "title": "Required Documents for Health Claims",
+        "keywords": ["document", "required", "upload", "hospital bill", "discharge", "medical report", "prescription", "receipt", "claim"],
+        "content": "Required documents for a health reimbursement claim include: (1) Signed claim form and policy number; (2) Original itemized hospital final bill with breakup of charges; (3) Discharge summary signed by the treating doctor; (4) Diagnostic lab reports, X-rays/MRI, and doctor prescriptions; (5) Pharmacy bills with supporting prescriptions; (6) Payment receipts and cancelled cheque for NEFT reimbursement."
+      }
+    ]
+  },
+  {
+    "policyType": "HOME",
+    "policyCode": "POL-HOM-SHIELD",
+    "title": "InsureAI Home Shield Comprehensive",
+    "sections": [
+      {
+        "sectionId": "HOM-1.1",
+        "title": "Coverage Limit & Structure Overview",
+        "keywords": ["overview", "limit", "coverage limit", "sum insured", "home", "house", "building", "contents", "property"],
+        "content": "Home Shield Comprehensive protects residential building structure and household contents up to ₹25,00,000 (configurable per policy schedule: typically ₹20,00,000 structure and ₹5,00,000 contents). A standard policy deductible of ₹5,000 applies per approved claim."
+      },
+      {
+        "sectionId": "HOM-2.1",
+        "title": "Fire, Natural Disasters & Accidental Damage",
+        "keywords": ["fire", "flood", "earthquake", "storm", "cyclone", "lightning", "water", "leak", "pipe", "burst", "accident", "accidental", "damage", "covered"],
+        "content": "Covers physical loss or damage to the insured dwelling and listed contents caused by fire, explosion, lightning, flood, storm, cyclone, earthquake, landslide, burst water pipes, overflowing water tanks, or accidental impact by third-party vehicles/trees."
+      },
+      {
+        "sectionId": "HOM-2.2",
+        "title": "Burglary & Theft of Contents",
+        "keywords": ["theft", "burglary", "robbery", "stolen", "jewellery", "electronics", "appliance", "break-in"],
+        "content": "Covers loss or damage to insured household contents, appliances, and furniture resulting from forcible entry, burglary, or housebreaking. Police FIR and proof of ownership/purchase invoices are required."
+      },
+      {
+        "sectionId": "HOM-3.1",
+        "title": "Exclusions",
+        "keywords": ["exclusion", "excluded", "not covered", "wear", "tear", "termite", "dampness", "war", "nuclear", "unoccupied", "cash"],
+        "content": "The policy does NOT cover: (1) Gradual wear and tear, rust, dampness, mold, or termite/pest infestation; (2) Loss of cash, bullion, securities, or valuable documents; (3) Damage occurring while the property has remained unoccupied for more than 30 consecutive days without prior notice; (4) Electrical short-circuit damage limited solely to the appliance itself without resultant fire; (5) Wilful negligence, war, or nuclear risks."
+      },
+      {
+        "sectionId": "HOM-4.1",
+        "title": "Required Documents for Home Claims",
+        "keywords": ["document", "required", "upload", "repair invoice", "estimate", "fir", "photo", "fire brigade", "ownership", "claim"],
+        "content": "Required documents for a home insurance claim include: (1) Completed claim form with policy number; (2) Itemized repair invoice or licensed contractor estimate; (3) Clear photographs or video of damaged areas and affected items; (4) Fire brigade report (for fire claims) or Police FIR (for burglary/theft); (5) Purchase receipts or valuation certificates for high-value damaged or stolen contents; (6) Proof of property ownership or occupancy."
+      }
+    ]
+  }
+]

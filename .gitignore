@@ -1,0 +1,30 @@
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/out-tsc/
+
+# Java / Maven build & local runtime data
+backend/target/
+backend/data/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ai-service/__pycache__/
+ai-service/services/__pycache__/
+
+# Secrets & local environment files
+.env
+*.local.env
+
+# IDE & OS files
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.log
+.DS_Store
+Thumbs.db

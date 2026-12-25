@@ -1,0 +1,29 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: insureai-backend
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 25MB
+
+insureai:
+  jwt:
+    secret: ${JWT_SECRET:InsureAI-Super-Secret-Key-Change-In-Production-2026-Secure-HS256}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:4200,http://127.0.0.1:4200}
+  firebase:
+    web-api-key: ${FIREBASE_WEB_API_KEY:AIzaSyC9vMlQagR6P1aWRMmSg0h4YRJG6Am-WyE}
+    database-url: ${FIREBASE_DATABASE_URL:https://insureai-9bd2b-default-rtdb.firebaseio.com}
+    auth-token: ${FIREBASE_AUTH_TOKEN:}
+    local-store-path: ${LOCAL_RTDB_PATH:./data/insureai-rtdb.json}
+  supabase:
+    url: ${SUPABASE_URL:}
+    service-key: ${SUPABASE_SERVICE_KEY:}
+    bucket: ${SUPABASE_BUCKET:insureai-documents}
+    local-storage-path: ${LOCAL_STORAGE_PATH:./data/supabase-bucket}
+  ai:
+    service-url: ${AI_SERVICE_URL:http://127.0.0.1:8001}

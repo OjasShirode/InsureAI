@@ -1,0 +1,17 @@
+CITYCARE MULTISPECIALITY HOSPITAL
+Final Inpatient Hospital Bill
+Bill No: CCH-90821
+Date: 2026-12-10
+
+Policy Number: POL-HLT-2026-2001
+Patient Name: Arjun Mehta
+Hospital: CityCare Multispeciality Hospital
+
+Charges Breakdown:
+Room Rent (3 Days - Single AC)        INR 15,000
+Consultant & Surgeon Fees             INR 12,500
+Diagnostic Labs & Imaging             INR 6,500
+Pharmacy & Medicines                  INR 4,000
+
+Net Payable: ₹38,000
+Discharge Date: 2026-12-10
